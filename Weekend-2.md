@@ -42,8 +42,17 @@
 
 ---
 ##Praca domowa
-> todo
+
+### Fsd.{Name}.Ex2
+> todo: zadanie z dziedziczeniem klas
+
+### Fsd.{Name}.Ex3
+> todo: zadanie z interfejsami i odpowiednim ułożeniem komponentów
+
 ---
 ##Materiały dodatkowe
 [C# Tutorial](http://www.tutorialspoint.com/csharp/)
 
+[https://www.scrumalliance.org/why-scrum](What is Scrum)
+
+[https://www.codeproject.com/Articles/703634/SOLID-architecture-principles-using-simple-Csharp](SOLID for C# developers)
