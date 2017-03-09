@@ -15,6 +15,7 @@
   - kompilacja
   - Visual Studio Community - podstawy
 4. Pierwsza aplikacja
+  - stworzenie solucji na rozwiązania zadań domowych **Fsd.{Name}** 
   - tworzenie projektu z użyciem szablonu
   - omówienie pliku *.cs
   - aplikacja "hello, world"
