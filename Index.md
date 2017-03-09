@@ -8,6 +8,4 @@
 
 ***
 
-> Author: **Kamil Wołczyk**
-
-HeadChannel Ltd
+> Author: **Kamil Wołczyk** HeadChannel Ltd
