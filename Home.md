@@ -53,5 +53,11 @@
 ---
 ##Materiały dodatkowe
 [C# Tutorial](http://www.tutorialspoint.com/csharp/)
+
 [.NET Development](https://msdn.microsoft.com/en-us/library/ff361664(v=vs.110).aspx)
+
 [Git Reference](https://git-scm.com/docs)
+
+[GIT Tutorial](https://www.atlassian.com/git/tutorials)
+
+[Gitflow](https://datasift.github.io/gitflow/IntroducingGitFlow.html)
