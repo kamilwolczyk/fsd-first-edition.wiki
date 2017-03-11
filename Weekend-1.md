@@ -46,7 +46,7 @@
 
 ---
 ##Praca domowa
-### Fsd.{Name}.Ex1
+### Fsd.{Name}.Cs1
 > Stworzyć program konsolowy, który przyjmuje dowolne parametry poprzez wywołanie pliku exe z konsoli Windows i analizuje każdy argument z osobna. Na analizę składa się policzenie wszystkich małych i dużych liter a także cyfr. Rezultatem działania programu ma być wyświetlony w konsoli tekst:
 
 
