@@ -52,6 +52,10 @@
 
 ![cs-ex1-introduction](https://github.com/kamilwolczyk/fsd-first-edition/blob/develop/docs/images/cs-ex1-introduction.PNG)
 
+
+UWAGA
+Proszę swoje zmiany wrzucić do brancha **feature/fsd-{imie}-cs1** np. feature/fsd-kamil-cs1. Po zakończeniu prac proszę zrobić pull request wskazując jako branch bazowy do porównania **develop** oraz dodać mnie (kamilwolczyk) jako osobę do review.
+
 ---
 ##Materiały dodatkowe
 [C# Tutorial](http://www.tutorialspoint.com/csharp/)
