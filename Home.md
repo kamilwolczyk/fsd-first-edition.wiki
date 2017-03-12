@@ -1,6 +1,15 @@
 #Full Stack Development Academy
 ##Edition 1
 
+### Komentarz do kolejnych zajęć:
+Prrzed kolejnymi zajęciami proszę mocno poćwiczyć następujące kwestie:
+  - tworzenie zmiennych
+  - operacje matematyczne i logiczne
+  - pętle: for(){}, foreach(){}, do {} while(), while(){}
+  - instrukcje warunkowe: if, switch, operator warunkowy a ? b:c
+  - TWORZENIE WŁASNYCH FUNKCJI I ICH WYWOŁANIE
+
+
 Zajęcia odbywają się w weekendy w godzinach **09:00 - 16:00**
 
 Weekend | Termin | Sala | Szczegóły
