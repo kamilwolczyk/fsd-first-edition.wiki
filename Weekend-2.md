@@ -1,5 +1,5 @@
-#Weekend 2
-##Sobota 23.03.2017
+# Weekend 2
+## Sobota 23.03.2017
 1. Scrum
   - metodyka zwinna
   - role w zespole
@@ -21,7 +21,7 @@
   - polimorfizm
   - przeciążanie metod
 
-##Niedziela 12.03.2017
+## Niedziela 24.03.2017
 1. Klasy abstrakcyjne
   - tworzenie elementu abstrakcyjnego
   - polimorfizm w klasie abstrakcyjnej: słowo kluczowe abstract
@@ -41,16 +41,16 @@
   - projektowanie architektury
 
 ---
-##Praca domowa
+## Praca domowa
 
-### Fsd.{Name}.Ex2
+### Fsd.{Name}.Cs2
 > todo: zadanie z dziedziczeniem klas
 
-### Fsd.{Name}.Ex3
+### Fsd.{Name}.Cs3
 > todo: zadanie z interfejsami i odpowiednim ułożeniem komponentów
 
 ---
-##Materiały dodatkowe
+## Materiały dodatkowe
 [C# Tutorial](http://www.tutorialspoint.com/csharp/)
 
 [https://www.scrumalliance.org/why-scrum](What is Scrum)
