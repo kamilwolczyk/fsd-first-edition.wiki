@@ -1,5 +1,7 @@
-#Weekend 1
-##Sobota 11.03.2017
+# Weekend 1
+
+## Sobota 11.03.2017
+
 1. Wprowadzenie
   - omówienie kursu
   - przedstawienie oczekiwań
@@ -22,7 +24,7 @@
   - profile kompilacji
   - omówienie *.sln i *.csproj
 
-##Niedziela 12.03.2017
+## Niedziela 12.03.2017
 1. Podstawy języka C# i poznanie debugger'a
   - typy danych
   - tworzenie zmiennych i ich konwersja (explicit i implicit)
@@ -45,7 +47,7 @@
   - gitflow
 
 ---
-##Praca domowa
+## Praca domowa
 ### Fsd.{Name}.Cs.Ex1 w solucji Fsd.{Name}.Cs
 > Stworzyć program konsolowy, który przyjmuje dowolne parametry poprzez wywołanie pliku exe z konsoli Windows i analizuje każdy argument z osobna. Na analizę składa się policzenie wszystkich małych i dużych liter a także cyfr. Rezultatem działania programu ma być wyświetlony w konsoli tekst:
 
@@ -57,7 +59,7 @@ UWAGA
 Proszę swoje zmiany wrzucić do brancha **feature/fsd-{imie}-cs1** np. feature/fsd-kamil-cs1. Po zakończeniu prac proszę zrobić pull request wskazując jako branch bazowy do porównania **develop** oraz dodać mnie (kamilwolczyk) jako osobę do review.
 
 ---
-##Materiały dodatkowe
+## Materiały dodatkowe
 [C# Tutorial](http://www.tutorialspoint.com/csharp/)
 
 [.NET Development](https://msdn.microsoft.com/en-us/library/ff361664(v=vs.110).aspx)
