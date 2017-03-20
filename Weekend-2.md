@@ -53,6 +53,6 @@
 ## Materiały dodatkowe
 [C# Tutorial](http://www.tutorialspoint.com/csharp/)
 
-[https://www.scrumalliance.org/why-scrum](What is Scrum)
+[What is Scrum](https://www.scrumalliance.org/why-scrum)
 
-[https://www.codeproject.com/Articles/703634/SOLID-architecture-principles-using-simple-Csharp](SOLID for C# developers)
+[SOLID for C# developers](https://www.codeproject.com/Articles/703634/SOLID-architecture-principles-using-simple-Csharp)
