@@ -2,12 +2,7 @@
 ##Edition 1
 
 ### Komentarz do kolejnych zajęć:
-Prrzed kolejnymi zajęciami proszę mocno poćwiczyć następujące kwestie:
-  - tworzenie zmiennych
-  - operacje matematyczne i logiczne
-  - pętle: for(){}, foreach(){}, do {} while(), while(){}
-  - instrukcje warunkowe: if, switch, operator warunkowy a ? b:c
-  - TWORZENIE WŁASNYCH FUNKCJI I ICH WYWOŁANIE
+Przypominam o oddawaniu zadań poprzez tworzenie pull requestów bazujących na własnych branchach: 'feature/fsd-{imie}-cs{X} gdzie {imie} to imię autora a {X} to numer zadania 
 
 
 Zajęcia odbywają się w weekendy w godzinach **09:00 - 16:00**
