@@ -44,10 +44,17 @@
 ## Praca domowa
 
 ### Fsd.{Name}.Cs2
-> todo: zadanie z dziedziczeniem klas
+> Napisać program który będzie symulował "fabrykę zwierząt". Dla zdefiniowanych gatunków zwierząt (np. krowa, kot, pies, świnia) program ma pytać użytkownika o liczbę zwierząt danego gatunku oraz o imię każdego tworzonego zwierzaka. Następnie po akcji utworzenia każdy zwierzak przedstawia się wydając odpowiedni odgłos. Przykładowy screen programu zaprezentowano poniżej:
+![Screen](https://github.com/kamilwolczyk/fsd-first-edition/blob/develop/docs/images/cs-ex2-interfaces.PNG) 
 
 ### Fsd.{Name}.Cs3
-> todo: zadanie z interfejsami i odpowiednim ułożeniem komponentów
+> Stwórz program magazynu produktów, który umożliwia użytkownikowi dodawanie produktów, wyświetlania stanu magazynowego oraz zakup produktu. Konsola powinna odświeżać wygląd po każdej akcji. Należy pamiętać o odpowiedniej architekturze programu: podział na komponenty, zasady SOLID, KISS a także to dobrych praktykach tworzenia oprogramowania
+
+![screen1](https://github.com/kamilwolczyk/fsd-first-edition/blob/develop/docs/images/cs-ex3-objects-1.PNG)
+
+![screen2](https://github.com/kamilwolczyk/fsd-first-edition/blob/develop/docs/images/cs-ex3-objects-2.PNG)
+
+![screen3](https://github.com/kamilwolczyk/fsd-first-edition/blob/develop/docs/images/cs-ex3-objects-3.PNG)
 
 UWAGA
 Oba zadania wykonujemy w branchu feature/fsd-{imie}-cs2 i tworzymy 1 pull request do sprawdzenia
