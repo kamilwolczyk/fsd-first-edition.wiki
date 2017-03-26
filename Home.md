@@ -1,5 +1,5 @@
-#Full Stack Development Academy
-##Edition 1
+# Full Stack Development Academy
+## Edition 1
 
 ### Komentarz do kolejnych zajęć:
 Przypominam o oddawaniu zadań poprzez tworzenie pull requestów bazujących na własnych branchach: 'feature/fsd-{imie}-cs{X}' gdzie {imie} to imię autora a {X} to numer zadania 
