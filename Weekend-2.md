@@ -49,6 +49,9 @@
 ### Fsd.{Name}.Cs3
 > todo: zadanie z interfejsami i odpowiednim ułożeniem komponentów
 
+UWAGA
+Oba zadania wykonujemy w branchu feature/fsd-{imie}-cs2 i tworzymy 1 pull request do sprawdzenia
+
 ---
 ## Materiały dodatkowe
 [C# Tutorial](http://www.tutorialspoint.com/csharp/)
