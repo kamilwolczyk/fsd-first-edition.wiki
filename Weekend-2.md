@@ -45,6 +45,7 @@
 
 ### Fsd.{Name}.Cs2
 > Napisać program który będzie symulował "fabrykę zwierząt". Dla zdefiniowanych gatunków zwierząt (np. krowa, kot, pies, świnia) program ma pytać użytkownika o liczbę zwierząt danego gatunku oraz o imię każdego tworzonego zwierzaka. Następnie po akcji utworzenia każdy zwierzak przedstawia się wydając odpowiedni odgłos. Przykładowy screen programu zaprezentowano poniżej:
+
 ![Screen](https://github.com/kamilwolczyk/fsd-first-edition/blob/develop/docs/images/cs-ex2-interfaces.PNG) 
 
 ### Fsd.{Name}.Cs3
