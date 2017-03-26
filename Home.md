@@ -2,7 +2,7 @@
 ##Edition 1
 
 ### Komentarz do kolejnych zajęć:
-Przypominam o oddawaniu zadań poprzez tworzenie pull requestów bazujących na własnych branchach: 'feature/fsd-{imie}-cs{X} gdzie {imie} to imię autora a {X} to numer zadania 
+Przypominam o oddawaniu zadań poprzez tworzenie pull requestów bazujących na własnych branchach: 'feature/fsd-{imie}-cs{X}' gdzie {imie} to imię autora a {X} to numer zadania 
 
 
 Zajęcia odbywają się w weekendy w godzinach **09:00 - 16:00**
