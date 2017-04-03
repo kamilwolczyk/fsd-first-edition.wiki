@@ -30,15 +30,24 @@
   - tablica routingu
   - segmenty, argumenty, kolejność wpisów do tablicy
 3. Podział logiki na kontrolery i akcje
-  - 
-4. 
-  - 
+  - podział funkcjonalności na osobne części
+  - odpowiedź w postaci html i json
+  - aplikacja do wyświetlenia daty
+4. Silnik widoku Razor
+  - słowa kluczowe @model, @Model
+  - przekazywanie modelu z kontrolera do widoku
+  - operacje for, foreach, if, function w widoku
+  - klasa @Html
 
 ---
 ## Praca domowa
 ### Fsd.{Name}.Ex4
 
-> todo
+> Stworzyć aplikację webową dostępną poprzez przeglądarkę, która udostępnia listę produktów. Dla stworzonej w pamięci, przykładowej listy 20 produktów zaiwerających 5 parametrów: producent, model, cena, data produkcji i typ wyświetlić następujące informacje w podanych adresach protokołu www:
+>  - (http get) domain.com/ - wyświetlenie tekstu powitalnego i informacji ile mamy produktów
+>  - (http get) domain.com/products - lista wszystkich produktów
+>  - (http get) domain.com/prodcuts?page=x&items=y - pobranie części produktów ze strony x o rozmiarze y (x, y to liczby naturalne >0)
+>  - (http get) domain.com/about - proste informacje o autorze strony
 ---
 ## Materiały dodatkowe
 [C# Tutorial](http://www.tutorialspoint.com/csharp/)
