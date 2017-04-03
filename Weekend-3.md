@@ -51,3 +51,5 @@
 ---
 ## Materiały dodatkowe
 [C# Tutorial](http://www.tutorialspoint.com/csharp/)
+[ASP.NET MVC](https://www.asp.net/mvc)
+[Http](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol)
