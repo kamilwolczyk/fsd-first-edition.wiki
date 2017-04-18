@@ -39,8 +39,9 @@
   - update xxx set pole=value where ...
   - delete from xxx where ...
 3. Połączenie z bazą danych poprzez ADO.NET
-  - dodawanie connection string'a
-  - 
+  - tworzenie connection string'a
+  - połączenie z bazą poprzez data reader
+  - biblioteka do mapowania wyników na obiekty
 4. Entity Framework
   - 
 
@@ -61,3 +62,5 @@
 [ASP MVC](https://www.asp.net/mvc)
 
 [Kurs SQL](http://www.sqlpedia.pl/kurs-sql/)
+
+[ADO.NET](http://csharp-station.com/Tutorial/AdoDotNet)
