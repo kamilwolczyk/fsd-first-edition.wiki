@@ -23,12 +23,25 @@
 
 ## Niedziela 23.04.2017
 1. Instalacja SQL Server Express 2014
+  - nowa instancja SQL
+  - instalacja SQL Management Studio
+  - poznanie DBMS
+  - tworzenie prostej bazy danych samochodów
+2. Ćwiczenie podstawowych zapytań
+  - select * form ...
+  - select distinct|all|top(n), orderby asc|desc
+  - where
+  - złączenia: wewnętrzne i zewnętrze
+  - groupby + funkcje skalarne: min, max, anv, sum, count
+  - having
+  - podzapytania
+  - insert into xxx values ('')
+  - update xxx set pole=value where ...
+  - delete from xxx where ...
+3. Połączenie z bazą danych poprzez ADO.NET
+  - dodawanie connection string'a
   - 
-2. 
-  - 
-3. 
-  - 
-4. 
+4. Entity Framework
   - 
 
 ---
@@ -44,5 +57,7 @@
 ---
 ## Materiały dodatkowe
 [C# Tutorial](http://www.tutorialspoint.com/csharp/)
+
 [ASP MVC](https://www.asp.net/mvc)
+
 [Kurs SQL](http://www.sqlpedia.pl/kurs-sql/)
