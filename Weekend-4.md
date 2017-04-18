@@ -22,7 +22,7 @@
   - wyświetlenie informacji po pewnej akcji - ActionView
 
 ## Niedziela 23.04.2017
-1. 
+1. Instalacja SQL Server Express 2014
   - 
 2. 
   - 
@@ -33,10 +33,16 @@
 
 ---
 ## Praca domowa
-### Fsd.{Name}.Ex5
 
-> todo
+> Rozbudować poprzednią aplikację (lista produktów) dodając 
+>  - dependency injection
+>  - hostowanie na serwerze IIS i uruchamianie debuggera pod adresem http://fsd.dev/
+>  - bazę danych produktów (SQL server)
+>  - stronę dodawania produktu
+>  - walidację dodawania produktów
 
 ---
 ## Materiały dodatkowe
 [C# Tutorial](http://www.tutorialspoint.com/csharp/)
+[ASP MVC](https://www.asp.net/mvc)
+[Kurs SQL](http://www.sqlpedia.pl/kurs-sql/)
