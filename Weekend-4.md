@@ -43,7 +43,7 @@
   - połączenie z bazą poprzez data reader
   - biblioteka do mapowania wyników na obiekty
 4. Entity Framework
-  - 
+  - dodanie kontekstu bazy i kilku przykładowego modelu sklepu 
 
 ---
 ## Praca domowa
@@ -64,3 +64,5 @@
 [Kurs SQL](http://www.sqlpedia.pl/kurs-sql/)
 
 [ADO.NET](http://csharp-station.com/Tutorial/AdoDotNet)
+
+[Entity Framework](https://docs.microsoft.com/en-us/aspnet/mvc/overview/getting-started/getting-started-with-ef-using-mvc/creating-an-entity-framework-data-model-for-an-asp-net-mvc-application)
