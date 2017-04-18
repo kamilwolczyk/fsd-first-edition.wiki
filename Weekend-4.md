@@ -43,7 +43,10 @@
   - połączenie z bazą poprzez data reader
   - biblioteka do mapowania wyników na obiekty
 4. Entity Framework
-  - dodanie kontekstu bazy i kilku przykładowego modelu sklepu 
+  - dodanie kontekstu bazy
+  - tworzenie encji
+  - podejście code first
+  - migracje bazy
 
 ---
 ## Praca domowa
