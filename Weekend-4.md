@@ -54,9 +54,11 @@
 > Rozbudować poprzednią aplikację (lista produktów) dodając 
 >  - dependency injection
 >  - hostowanie na serwerze IIS i uruchamianie debuggera pod adresem http://fsd.dev/
+>  - ładny layout dostępny na każdej stronie z odpowiednim tytułem strony
+>  - partial view prezenujący reklamy na stronie
 >  - bazę danych produktów (SQL server)
->  - stronę dodawania produktu
->  - walidację dodawania produktów
+>  - stronę dodawania produktu - należy mieć możliwość wpisania wszystkich wymaganych parametrów
+>  - walidację dodawania produktów - wszystkie pola wymagane, cena większa niż 0, data produkcji mniejsza niż data aktualna
 
 ---
 ## Materiały dodatkowe
