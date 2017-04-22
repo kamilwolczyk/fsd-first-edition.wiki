@@ -57,6 +57,7 @@
 >  - ładny layout dostępny na każdej stronie z odpowiednim tytułem strony
 >  - partial view prezenujący reklamy na stronie
 >  - bazę danych produktów (SQL server)
+>  - stronę wyświetlenia szczegółów produktu (dane tylko do odczytu)
 >  - stronę dodawania produktu - należy mieć możliwość wpisania wszystkich wymaganych parametrów
 >  - walidację dodawania produktów - wszystkie pola wymagane, cena większa niż 0, data produkcji mniejsza niż data aktualna
 
