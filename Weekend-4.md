@@ -42,7 +42,9 @@
   - tworzenie connection string'a
   - połączenie z bazą poprzez data reader
   - biblioteka do mapowania wyników na obiekty
-4. Entity Framework
+4. Tworzenie aplikacji pozwalacjącej pobrań dane
+ - utworzenie generycznej klasy repozytorium do pobierania danych z bazy
+5. Entity Framework *Przesunięte na kolejne zajęcia
   - dodanie kontekstu bazy
   - tworzenie encji
   - podejście code first
