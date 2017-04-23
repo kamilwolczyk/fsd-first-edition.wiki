@@ -2,7 +2,8 @@
 ## Edition 1
 
 ### Komentarz do kolejnych zajęć:
-Przypominam o oddawaniu zadań poprzez tworzenie pull requestów bazujących na własnych branchach: 'feature/fsd-{imie}-cs{X}' gdzie {imie} to imię autora a {X} to numer zadania 
+Entity framework został przesunięty na weekend 6-7 maja 2017
+Proszę o dokończenie zadania z zajęć: wyświetlenie listy i edycji encji FootballTeam
 
 
 Zajęcia odbywają się w weekendy w godzinach **09:00 - 16:00**
