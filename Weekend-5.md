@@ -9,27 +9,50 @@
   - objaśnienie potrzeby stosowania API, wyjaśnienie mechanizmu AJAX
   - stworzenie kontrolera ApiController
   - zapytanie aplikacji poprzez klienta http
-3. 
-  - 
-4. 
-  - 
+3. HTML - podstawy
+ - wyjasnienie odpowiedzi tekstowej serwera, podział odpowiedzialności na komponenty html, css i js
+ - tworzenie drzewa DOM w przeglądarce. Problemy wielu przeglądarek
+ - struktura dokumentu html: head i body
+ - html5 - nowe elementy w strukturze: header, footer, nav, section, aside
+ - klasy i identyfikatory
+d) CSS - podstawy
+ - zasady kaskadowych arkuszy styli
+ - nadawanie elementom stylu: kolor, wielkość, obramowanie, czcionka itp
+ - model pudełka: margin, border, padding, width
+ - pozycjonowanie: static, relative, absolute, fixed
+ - ćwiczenie stylowania elementów
 
 ## Niedziela 07.05.2017
-1. 
-  - 
-2. 
-  - 
-3. 
-  - 
-4. 
-  - 
+1. Biblioteka bootstrap
+ - ogólna charakterystyka, wyjaśnienie RWD
+ - pobranie biliboteki do aplikacji
+ - grid system
+ - komponenty: przyciski, panele, tła, chcionki, nagłówki
+2. Preprocesory css: less i sass
+ - omówienie potrzeby stosowania preprocesorów
+ - przykład zastosowania
+3. Podstawy języka javascript
+ - idea i potrzeba języka programowania po stronie klienta
+ - mechanizm dodawania skryptów
+ - cechy języka: skryptowy, niekompilowany, 1-wątkowy, bez typowania zmiennych, więcej dobrowolności ale przez to potrzeba większej kontroli przez developera
+ - wyjaśnienie event loop
+ - dodanie pierwszego skryptu do dokumentu, który wyświetli komunikat
+ - najprostsza komunikacja: console.log(), console.error(), alert(), confirm(), prompt()
+ - zmienne, operatory, warunki (if-else, switch), pętle (for, for in)
+4. Poznanie narzędzia Chrome developer tools
+ - konsola
+ - sieć
+ - skrypty
+ - css
 
 ---
 ## Praca domowa
-### Fsd.{Name}.Ex6
+### Fsd.{Name}.Client - katalog nie projekt!
 
-> todo
+> 
 
 ---
 ## Materiały dodatkowe
-[C# Tutorial](http://www.tutorialspoint.com/csharp/)
+[Tutorial JavaScript](https://www.tutorialspoint.com/javascript/javascript_variables.htm)
+[Biblioteka bootstrap](http://getbootstrap.com/)
+[Html5](https://www.w3schools.com/html/html5_intro.asp)
