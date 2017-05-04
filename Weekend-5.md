@@ -12,10 +12,11 @@
 3. HTML - podstawy
  - wyjasnienie odpowiedzi tekstowej serwera, podział odpowiedzialności na komponenty html, css i js
  - tworzenie drzewa DOM w przeglądarce. Problemy wielu przeglądarek
+ - narzędzie Visual Studio Code
  - struktura dokumentu html: head i body
  - html5 - nowe elementy w strukturze: header, footer, nav, section, aside
  - klasy i identyfikatory
-d) CSS - podstawy
+4. CSS - podstawy
  - zasady kaskadowych arkuszy styli
  - nadawanie elementom stylu: kolor, wielkość, obramowanie, czcionka itp
  - model pudełka: margin, border, padding, width
