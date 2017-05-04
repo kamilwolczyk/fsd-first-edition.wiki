@@ -57,6 +57,7 @@ d) CSS - podstawy
 > - kontener pozwalający wprowadzać różną zawartość na różnych stronach
 > - stopka z dwoma listami zawierającymi linki do kilku przypadkowych stron
 > - podpis autora strony
+
 > Pliki html, css i skrypty dodać odpowiednio w katalogu Fsd.{Name}.Client/Fsd.{Name}.Client.Ex1
 > Strona powinna być przygotowana w technologii RWD
 ---
