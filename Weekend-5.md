@@ -1,6 +1,6 @@
 # Weekend 5
 ## Sobota 06.05.2017
-1. Entity Framework *Przesunięte na kolejne zajęcia
+1. Entity Framework
   - dodanie kontekstu bazy
   - tworzenie encji
   - podejście code first
