@@ -47,10 +47,18 @@ d) CSS - podstawy
 
 ---
 ## Praca domowa
-### Fsd.{Name}.Client - katalog nie projekt!
+### Fsd.{Name}.Client.Ex1
 
-> 
-
+> Stworzyć szkielet aplikacji webowej zawierający baner, menu poziome z 3 statycznymi przyciskami, kontener na zawartość, a także stopkę z dwoma listami odnośników.
+> Konkretny styl nie jest wymagany, jednak strona powinna zawierać następujące cechy:
+> - szerokość strony 70% rozmiaru okna, zawartość odseparowana od tła (obramowanie lub cień)
+> - baner z odpowiednio dobranym zdjęciem w tle, z kolorowym tekstem logo
+> - odseparowane menu z "animowanymi" przyciskami
+> - kontener pozwalający wprowadzać różną zawartość na różnych stronach
+> - stopka z dwoma listami zawierającymi linki do kilku przypadkowych stron
+> - podpis autora strony
+> Pliki html, css i skrypty dodać odpowiednio w katalogu Fsd.{Name}.Client/Fsd.{Name}.Client.Ex1
+> Strona powinna być przygotowana w technologii RWD
 ---
 ## Materiały dodatkowe
 [Tutorial JavaScript](https://www.tutorialspoint.com/javascript/javascript_variables.htm)
