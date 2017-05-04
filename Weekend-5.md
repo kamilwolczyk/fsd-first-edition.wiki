@@ -54,5 +54,7 @@ d) CSS - podstawy
 ---
 ## Materiały dodatkowe
 [Tutorial JavaScript](https://www.tutorialspoint.com/javascript/javascript_variables.htm)
+
 [Biblioteka bootstrap](http://getbootstrap.com/)
+
 [Html5](https://www.w3schools.com/html/html5_intro.asp)
