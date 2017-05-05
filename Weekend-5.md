@@ -60,7 +60,10 @@
 > - podpis autora strony
 
 > Pliki html, css i skrypty dodać odpowiednio w katalogu Fsd.{Name}.Client/Fsd.{Name}.Client.Ex1
-> Strona powinna być przygotowana w technologii RWD
+> Strona powinna być przygotowana w technologii RWD!
+
+[Rezultat](https://github.com/kamilwolczyk/fsd-first-edition/blob/develop/docs/images/client-ex1.PNG)
+
 ---
 ## Materiały dodatkowe
 [Tutorial JavaScript](https://www.tutorialspoint.com/javascript/javascript_variables.htm)
