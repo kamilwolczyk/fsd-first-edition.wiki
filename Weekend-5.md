@@ -71,3 +71,5 @@
 [Biblioteka bootstrap](http://getbootstrap.com/)
 
 [Html5](https://www.w3schools.com/html/html5_intro.asp)
+
+[SASS Guide](http://sass-lang.com/guide)
