@@ -2,8 +2,7 @@
 ## Edition 1
 
 ### Komentarz do kolejnych zajęć:
-Entity framework został przesunięty na weekend 6-7 maja 2017
-Proszę o dokończenie zadania z zajęć: wyświetlenie listy i edycji encji FootballTeam
+Proszę zrobić pracę domową oraz zapoznać się dokładniej z: html, css, sass
 
 
 Zajęcia odbywają się w weekendy w godzinach **09:00 - 16:00**
