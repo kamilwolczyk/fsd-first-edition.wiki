@@ -1,3 +1,9 @@
+# Projekt
+
+> Wykonać dla klienta aplikację do zarządzania wypożyczalnią samochodów
+
+##  Wymagania zebrane przez uczestników
+
 1. Aplikacja webowa(single page),RWD
 2. Dostęp dla pracowników(kupowanie,ubezpieczanie,przeglądy)
 3. Dostęp dla klienta(dostępne samochody, cennik, rezerwacja)
