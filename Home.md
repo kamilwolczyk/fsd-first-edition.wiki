@@ -1,8 +1,11 @@
 # Full Stack Development Academy
 ## Edition 1
 
+### Projekt
+[Szczegóły](https://github.com/kamilwolczyk/fsd-first-edition/wiki/projekt)
+
 ### Komentarz do kolejnych zajęć:
-Proszę zrobić pracę domową oraz zapoznać się dokładniej z: html, css, sass
+
 
 
 Zajęcia odbywają się w weekendy w godzinach **09:00 - 16:00**
