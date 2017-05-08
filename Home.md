@@ -2,7 +2,7 @@
 ## Edition 1
 
 ### Projekt
-[Szczegóły](https://github.com/kamilwolczyk/fsd-first-edition/wiki/projekt)
+[Szczegóły](https://github.com/kamilwolczyk/fsd-first-edition/wiki/Project)
 
 ### Komentarz do kolejnych zajęć:
 
