@@ -1,50 +1,54 @@
 # Weekend 5
 ## Sobota 06.05.2017
-1. Entity Framework
-  - dodanie kontekstu bazy
-  - tworzenie encji
-  - podejście code first
-  - migracje bazy
-2. WebAPI
-  - objaśnienie potrzeby stosowania API, wyjaśnienie mechanizmu AJAX
-  - stworzenie kontrolera ApiController
-  - zapytanie aplikacji poprzez klienta http
+1. Entity framework
+ - wyjaśnić po co entity framework - co to jest i jakie ma zastosowanie
+ - zainstalować entity framework poprzez nuget package manager
+ - utworzyć connection string w aplikacji
+ - dodać kontekst bazy danych - DbContext oraz DbSet wskazujące na tabele
+ - pobranie danych poprzez entity framework
+2. Mechanizm code first w Entity Framework
+ - zmodyfikować encje w aplikacji
+ - wygenerować migrację poprzez komendę 'add-migration'
+ - zaktualizować bazę danych poprzez komendę 'update-database'
+ - ćwiczenie pobierania i zapisywania danych z użyciem DbContext oraz DbSet<TEntity>. Użycie metody SaveChanges()
 3. HTML - podstawy
- - wyjasnienie odpowiedzi tekstowej serwera, podział odpowiedzialności na komponenty html, css i js
- - tworzenie drzewa DOM w przeglądarce. Problemy wielu przeglądarek
- - narzędzie Visual Studio Code
+ - opowiedzieć o odpowiedzi tekstowej z serwera
+ - wyjaśnić jak działa podział na części: html, css, javascript
+ - jak działa przeglądarka - tworzenie drzewa DOM
  - struktura dokumentu html: head i body
  - html5 - nowe elementy w strukturze: header, footer, nav, section, aside
- - klasy i identyfikatory
-4. CSS - podstawy
+d) Css - podstawy
+ - rodzaje selektorów css: a) znacznik html  b) id, klasa  c) potomek d) atrubytut  
  - zasady kaskadowych arkuszy styli
- - nadawanie elementom stylu: kolor, wielkość, obramowanie, czcionka itp
+ - nadawanie elementom stylu: kolor, wielkość, obramowanie
  - model pudełka: margin, border, padding, width
  - pozycjonowanie: static, relative, absolute, fixed
- - ćwiczenie stylowania elementów
+ - sposób wyświetlenia: block, inline itp
+ - ćwiczenie na pozycjonowanie elementów
 
 ## Niedziela 07.05.2017
 1. Biblioteka bootstrap
+ - instalacja visual studio code oraz NodeJS z narzędziem npm
  - ogólna charakterystyka, wyjaśnienie RWD
- - pobranie biliboteki do aplikacji
- - grid system
+ - dołączenie biblioteki bootstrap do aplikacji poprzez CDN
+ - dołączenie biblioteki poprzez NPM
  - komponenty: przyciski, panele, tła, chcionki, nagłówki
-2. Preprocesory css: less i sass
+ - ćwiczenie wyświetlenia komponentów na stronie
+2. Grid system w Bootstrap
+ - omówienie 12 kolumnowego układu
+ - ćwiczenie z tworzenia układów w oparciu o kolumny: container, fluid-container
+ - ćwiczenie z łączeniem komórek, zawieraniem row w cell, offset itp
+ - wykonanie kilku komponentów na stronie: przyciski z ikonami, panele, kontenery z tłem
+3. Preprocesory css: less i sass
  - omówienie potrzeby stosowania preprocesorów
- - przykład zastosowania
-3. Podstawy języka javascript
- - idea i potrzeba języka programowania po stronie klienta
- - mechanizm dodawania skryptów
- - cechy języka: skryptowy, niekompilowany, 1-wątkowy, bez typowania zmiennych, więcej dobrowolności ale przez to potrzeba większej kontroli przez developera
- - wyjaśnienie event loop
- - dodanie pierwszego skryptu do dokumentu, który wyświetli komunikat
- - najprostsza komunikacja: console.log(), console.error(), alert(), confirm(), prompt()
- - zmienne, operatory, warunki (if-else, switch), pętle (for, for in)
-4. Poznanie narzędzia Chrome developer tools
- - konsola
- - sieć
- - skrypty
- - css
+ - sass: variables, mixins, import
+ - ćwiczenie z użycia sass - wykonanie kilku plików scss (variables, global, site1, site2) i kompilacja przez dodatek visual studio code
+4. Web API
+ - wyjaśnić po co jest api - mechanizm SinglePageApp
+ - dodać kontroler api do aplikacji
+ - stworzyć prostą metodę zwracającą obiekt listy zespołów w API
+ - skonfigurować routing webapi w aplikacji mvc
+ - skonfigurować kontener DI (AutoFac) aby działał w ApiControlerze 
 
 ---
 ## Praca domowa
