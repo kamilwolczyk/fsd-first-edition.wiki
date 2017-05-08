@@ -17,7 +17,7 @@
  - jak działa przeglądarka - tworzenie drzewa DOM
  - struktura dokumentu html: head i body
  - html5 - nowe elementy w strukturze: header, footer, nav, section, aside
-d) Css - podstawy
+4. Css - podstawy
  - rodzaje selektorów css: a) znacznik html  b) id, klasa  c) potomek d) atrubytut  
  - zasady kaskadowych arkuszy styli
  - nadawanie elementom stylu: kolor, wielkość, obramowanie
