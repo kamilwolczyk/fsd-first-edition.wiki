@@ -23,10 +23,21 @@ Zmienne
 - wykonanie zadań: "zegarek" i "logger kliknięcia"
 
 ## Niedziela 21.05.2017
-1. 
-2.
-3.
-4.
+1. Biblioteka jQuery
+- dołączenie biblioteki do aplikacji
+- zdarzenia i callbacki
+- pobieranie elementów
+- manipulacja drzewem DOM
+2. Pobieranie danych z serwera http
+- zapytanie get i post. Odbieranie json
+- ćwiczenie z uzupełnieniem zawartości strony Client.Ex1 (dociąganie content.html poprzez get)
+3. Komponenty javascript biblioteki bootstrap
+- ćwiczenie użycia gotowych kontrolek biblioteki bootstrap
+4. Nowe funkcje standardu HTML5
+- web storage
+- canvas
+- web socket
+- web worker
 
 ---
 ## Praca domowa
