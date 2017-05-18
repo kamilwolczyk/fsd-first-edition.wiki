@@ -42,16 +42,26 @@ Zmienne
 ---
 ## Praca domowa
 ### Fsd.{Name}.Client.Ex2
+#### Uwaga! Proszę w tym zadaniu nie używać jquery.
 > Quiz
-> Napisać prosty quiz wyświetlający X pytań i 4 możliwe odpowiedzi do każdego pytania. Użytkownik powinien zaznaczać 1 możliwą odpowiedź i przechodzić do kolejnego pytania. Po przejściu wszystkich X pytań, aplikacja powinna podsumować i pokazać wynik. Jako bazę pytań użyć API ze strony https://opentdb.com/api_config.php 
+> Napisać prosty quiz wyświetlający X pytań (ustalona przez autora liczba np. 10) i 4 możliwe odpowiedzi do każdego pytania. Użytkownik powinien zaznaczać 1 możliwą odpowiedź i przechodzić do kolejnego pytania. Po przejściu wszystkich X pytań, aplikacja powinna podsumować i pokazać wynik. Jako bazę pytań użyć API ze strony https://opentdb.com/api_config.php 
+
+![Ex2](https://github.com/kamilwolczyk/fsd-first-edition/blob/develop/docs/images/client-ex2.1.PNG)
+
 ### Fsd.{Name}.Client.Ex3
 > Color picker
+> Stworzyć prosty "selektor" kolorów. Kontrolka powinna w lewej części wyświetlać małe kafelki zawierające kolor, a w prawym panelu wskazywać aktualnie wybrany kolor. Użytkownik powinien mieć możliwość klikając na małe kafelki zmieniać wybranie koloru.
+> Uwaga: przygotować się na powiększający się zakres kafelek koloru - nie deklarować ich na sztywno
+
+
+![Ex3](https://github.com/kamilwolczyk/fsd-first-edition/blob/develop/docs/images/client-ex3.PNG)
+
 ---
 ## Materiały dodatkowe
 [Tutorial JavaScript](https://www.tutorialspoint.com/javascript/javascript_variables.htm)
 
 [Biblioteka bootstrap](http://getbootstrap.com/)
 
-[Dokumentacja jQuery] (http://api.jquery.com/)
+[Dokumentacja jQuery](http://api.jquery.com/)
 
 [Html5](https://www.w3schools.com/html/html5_intro.asp)
