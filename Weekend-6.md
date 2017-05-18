@@ -42,11 +42,9 @@ Zmienne
 ---
 ## Praca domowa
 ### Fsd.{Name}.Client.Ex2
-#### Uwaga! To zadanie należy rozwiązać bez użycia biblioteki jQuery (czyste eventy przeglądarki i manipulowanie drzewem DOM)
 > Quiz
-
+> Napisać prosty quiz wyświetlający X pytań i 4 możliwe odpowiedzi do każdego pytania. Użytkownik powinien zaznaczać 1 możliwą odpowiedź i przechodzić do kolejnego pytania. Po przejściu wszystkich X pytań, aplikacja powinna podsumować i pokazać wynik. Jako bazę pytań użyć API ze strony https://opentdb.com/api_config.php 
 ### Fsd.{Name}.Client.Ex3
-#### Można użyć jQuery
 > Color picker
 ---
 ## Materiały dodatkowe
