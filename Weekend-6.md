@@ -64,4 +64,6 @@ Zmienne
 
 [Dokumentacja jQuery](http://api.jquery.com/)
 
+[Tutorial jQuery](https://www.tutorialspoint.com/jquery/jquery-basics.htm)
+
 [Html5](https://www.w3schools.com/html/html5_intro.asp)
