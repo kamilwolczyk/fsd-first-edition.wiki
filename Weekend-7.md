@@ -1,4 +1,4 @@
-# Weekend 6
+# Weekend 7
 ## Sobota 03.06.2017
 1. Trendy w programowaniu warstwy klienta
  - Node package manager
