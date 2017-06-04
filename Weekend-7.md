@@ -1,15 +1,47 @@
 # Weekend 6
 ## Sobota 03.06.2017
-1. 
-2.
-3.
-4.
+1. Trendy w programowaniu warstwy klienta
+ - Node package manager
+ - Webpack
+ - EcmaScript 6 i babel
+ - Frameworki MVVM i MVC w warstwie klienta
+
+2. Angular CLI
+- tworzenie nowej aplikacji z użyciem narzędzia angular CLI
+- omówienie struktury nowego projektu
+- przedstawienie modułu i komponentu głównego
+- generowanie komponentu z tekstem "Hello, world"
+
+3. Typescript
+- zmienne i funkcje
+- klasy i interfejsy
+- enumeracje
+- moduły i importy
+- dekoratory
+- wyrażenia lambda, interpolacja stringów
+
+4. Podejście tworzenia komponentów w aplikacji
+- generowanie komponentów poprzez CLI
+- two ways data binding i możliwa synchronizacja js-html
+- dyrektywy *ng-If/else i *ng-For
+- ćwiczenie "strona z zegarem"
 
 ## Niedziela 04.06.2017
-1. 
-2.
-3.
-4.
+1. Obsługa zdarzeń w AngularJS
+- możliwe hooki na przykładzie ngOnInit()
+- wywoływanie callbacków akcji użytkownika
+
+2. Wiele komponentów i reużywanie istniejących
+- przekazywanie parametrów do komponentu
+- zakres zmiennych
+- komunikacja przez @Input() i @Output. Klasa EventEmitter
+
+3. Dependency injection i serwisy
+- omówienie potrzeby stosowania serwisów
+- wstrzykiwanie zależności w UI
+
+4. Zastosowanie wszystkich poznanych aspektów w praktyce
+- tworzenie mini aplikacji "zarządzanie składem zespołu"
 
 ---
 ## Praca domowa
@@ -19,8 +51,8 @@
 
 ---
 ## Materiały dodatkowe
-[Tutorial JavaScript](https://www.tutorialspoint.com/javascript/javascript_variables.htm)
+[Tutorial Typescript](https://www.typescriptlang.org/)
 
-[Biblioteka bootstrap](http://getbootstrap.com/)
+[BAngular 4](https://angular.io/)
 
-[Html5](https://www.w3schools.com/html/html5_intro.asp)
+[Angular CLI](https://cli.angular.io/)
