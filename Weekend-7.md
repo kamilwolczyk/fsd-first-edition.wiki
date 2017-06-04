@@ -45,14 +45,15 @@
 
 ---
 ## Praca domowa
-### Fsd.{Name}.Client.Ex3
+### Fsd.{Name}.Ng.Ex1
 
-> TODO
+> Stworzyć aplikację obsługującą system zamówień w restauracji. Na stronie głównej wyświetlić należy 3 tabele: dostępne napoje, dostępne dania i tabela zamówionych produktów. W pierwszych dwóch tabelach należy wyświetlić tytuł i opis dania oraz jego cenę, a w ostatniej kolumnie zapewnić możliwość dodania produktu.
+> W dolnej tabeli należy zaprezentować zamówione produkty dając możliwość usunięcia produktu. Aplikacja powinna wyświetlać łączny koszt zamówionych towarów
 
 ---
 ## Materiały dodatkowe
 [Tutorial Typescript](https://www.typescriptlang.org/)
 
-[BAngular 4](https://angular.io/)
+[Angular 4](https://angular.io/)
 
 [Angular CLI](https://cli.angular.io/)
