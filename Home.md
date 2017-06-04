@@ -18,7 +18,7 @@ Weekend | Termin | Sala | Szczegóły
 4 | 22-23.04.2017 | piaskowa | [Idź](https://github.com/kamilwolczyk/fsd-first-edition/wiki/Weekend-4)
 5 | 06-07.05.2017 | zielona | [Idź](https://github.com/kamilwolczyk/fsd-first-edition/wiki/Weekend-5)
 6 | 20-21.05.2017 | piaskowa | [Idź](https://github.com/kamilwolczyk/fsd-first-edition/wiki/Weekend-6)
-7 | 03-04.06.2017 | grafitowa | [](https://github.com/kamilwolczyk/fsd-first-edition/wiki/Weekend-7)
+7 | 03-04.06.2017 | grafitowa | [Idź](https://github.com/kamilwolczyk/fsd-first-edition/wiki/Weekend-7)
 8 | 17-18.07.2017 | piaskowa | [](https://github.com/kamilwolczyk/fsd-first-edition/wiki/Weekend-8)
 
 
