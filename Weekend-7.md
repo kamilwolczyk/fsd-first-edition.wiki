@@ -50,6 +50,8 @@
 > Stworzyć aplikację obsługującą system zamówień w restauracji. Na stronie głównej wyświetlić należy 3 tabele: dostępne napoje, dostępne dania i tabela zamówionych produktów. W pierwszych dwóch tabelach należy wyświetlić tytuł i opis dania oraz jego cenę, a w ostatniej kolumnie zapewnić możliwość dodania produktu.
 > W dolnej tabeli należy zaprezentować zamówione produkty dając możliwość usunięcia produktu. Aplikacja powinna wyświetlać łączny koszt zamówionych towarów
 
+>![ng1](https://github.com/kamilwolczyk/fsd-first-edition/blob/develop/docs/images/ng-ex1-1.PNG)
+>![ng2](https://github.com/kamilwolczyk/fsd-first-edition/blob/develop/docs/images/ng-ex1-2.PNG)
 ---
 ## Materiały dodatkowe
 [Tutorial Typescript](https://www.typescriptlang.org/)
